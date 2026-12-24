@@ -1,1 +1,83 @@
-{}
+{
+    "sunnys": {
+        "rank": 2063,
+        "minutes_streamed": 7802,
+        "avg_viewers": 800,
+        "max_viewers": 2548,
+        "hours_watched": 104085,
+        "followers": 172,
+        "followers_total": 142734
+    },
+    "santipulgaz": {
+        "rank": 2607,
+        "minutes_streamed": 5644,
+        "avg_viewers": 818,
+        "max_viewers": 1811,
+        "hours_watched": 76955,
+        "followers": -517,
+        "followers_total": 100249
+    },
+    "youngbasedgo": {
+        "rank": 5087,
+        "minutes_streamed": 5089,
+        "avg_viewers": 455,
+        "max_viewers": 2476,
+        "hours_watched": 38617,
+        "followers": 1132,
+        "followers_total": 77544
+    },
+    "arky": {
+        "rank": 264,
+        "minutes_streamed": 11812,
+        "avg_viewers": 3085,
+        "max_viewers": 11128,
+        "hours_watched": 607355,
+        "followers": 5057,
+        "followers_total": 602198
+    },
+    "yugi2x": {
+        "rank": 166,
+        "minutes_streamed": 15497,
+        "avg_viewers": 3416,
+        "max_viewers": 12295,
+        "hours_watched": 882369,
+        "followers": 5594,
+        "followers_total": 471731
+    },
+    "nosiiree": {
+        "rank": 3430,
+        "minutes_streamed": 9262,
+        "avg_viewers": 422,
+        "max_viewers": 3021,
+        "hours_watched": 65149,
+        "followers": 533,
+        "followers_total": 75719
+    },
+    "1jdab1": {
+        "rank": 9801,
+        "minutes_streamed": 4887,
+        "avg_viewers": 232,
+        "max_viewers": 2314,
+        "hours_watched": 18867,
+        "followers": 147,
+        "followers_total": 37757
+    },
+    "redify": {
+        "rank": 2110,
+        "minutes_streamed": 10265,
+        "avg_viewers": 627,
+        "max_viewers": 1601,
+        "hours_watched": 107313,
+        "followers": 293,
+        "followers_total": 61191
+    },
+    "bigmonraph": {
+        "rank": 12422,
+        "minutes_streamed": 5615,
+        "avg_viewers": 161,
+        "max_viewers": 414,
+        "hours_watched": 15048,
+        "followers": -131,
+        "followers_total": 43203
+    }
+}
