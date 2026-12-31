@@ -1,6 +1,6 @@
 {
     "sunnys": {
-        "rank": 1779,
+        "rank": 1791,
         "minutes_streamed": 7994,
         "avg_viewers": 870,
         "max_viewers": 2860,
@@ -9,16 +9,16 @@
         "followers_total": 142895
     },
     "santipulgaz": {
-        "rank": 2905,
-        "minutes_streamed": 4650,
-        "avg_viewers": 836,
+        "rank": 3241,
+        "minutes_streamed": 4267,
+        "avg_viewers": 792,
         "max_viewers": 1788,
-        "hours_watched": 64803,
-        "followers": -591,
+        "hours_watched": 56323,
+        "followers": -559,
         "followers_total": 100137
     },
     "youngbasedgo": {
-        "rank": 3083,
+        "rank": 3063,
         "minutes_streamed": 5587,
         "avg_viewers": 681,
         "max_viewers": 13424,
@@ -27,7 +27,7 @@
         "followers_total": 79359
     },
     "arky": {
-        "rank": 255,
+        "rank": 263,
         "minutes_streamed": 11545,
         "avg_viewers": 3081,
         "max_viewers": 11128,
@@ -36,16 +36,16 @@
         "followers_total": 602710
     },
     "yugi2x": {
-        "rank": 142,
-        "minutes_streamed": 16189,
-        "avg_viewers": 3675,
+        "rank": 140,
+        "minutes_streamed": 16694,
+        "avg_viewers": 3759,
         "max_viewers": 15077,
-        "hours_watched": 991588,
-        "followers": 7787,
-        "followers_total": 474710
+        "hours_watched": 1045968,
+        "followers": 26214,
+        "followers_total": 493137
     },
     "nosiiree": {
-        "rank": 3329,
+        "rank": 3311,
         "minutes_streamed": 9558,
         "avg_viewers": 405,
         "max_viewers": 2795,
@@ -54,16 +54,16 @@
         "followers_total": 75873
     },
     "1jdab1": {
-        "rank": 10139,
-        "minutes_streamed": 4686,
-        "avg_viewers": 227,
-        "max_viewers": 2314,
-        "hours_watched": 17704,
-        "followers": 149,
-        "followers_total": 37723
+        "rank": 8899,
+        "minutes_streamed": 4750,
+        "avg_viewers": 259,
+        "max_viewers": 2555,
+        "hours_watched": 20467,
+        "followers": 246,
+        "followers_total": 37828
     },
     "redify": {
-        "rank": 2021,
+        "rank": 2032,
         "minutes_streamed": 10186,
         "avg_viewers": 631,
         "max_viewers": 1825,
@@ -72,12 +72,12 @@
         "followers_total": 61193
     },
     "bigmonraph": {
-        "rank": 7467,
-        "minutes_streamed": 5671,
-        "avg_viewers": 273,
+        "rank": 6969,
+        "minutes_streamed": 6045,
+        "avg_viewers": 279,
         "max_viewers": 1427,
-        "hours_watched": 25810,
-        "followers": -42,
-        "followers_total": 43299
+        "hours_watched": 28068,
+        "followers": -19,
+        "followers_total": 43322
     }
 }
